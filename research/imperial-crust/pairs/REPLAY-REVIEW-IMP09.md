@@ -7,7 +7,7 @@ per BOUNTIES.md; deadline 2027-01-06._
 
 ## What was replayed
 
-From the repository_pinned revision (`8a46e63`, PR #1206 merge; draft base
+From the pinned repository revision (`8a46e63`, PR #1206 merge; draft base
 `d25bf7d`):
 
     python research/imperial-crust/pairs/run_pairs.py --check

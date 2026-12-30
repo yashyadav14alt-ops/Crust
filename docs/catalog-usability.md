@@ -40,6 +40,46 @@ A record can only claim what its evidence supports. In particular:
 - No access grant; inclusion does not verify authorship or safety.
 - No ingestion of keys, private source, personal files, or RPC credentials.
 
+## Worked example (fictional records)
+
+The records below are **fictional examples for navigation practice only** —
+they do not describe real programs.
+
+| Program (fictional) | Network | Evidence status | Timestamp |
+|---|---|---|---|
+| Example Widget Program | devnet (fictional) | Deployment reported | 2026-01-01 (example) |
+| Example Ledger Program | devnet (fictional) | Executable observed | 2026-01-02 (example) |
+| Example Vault Program | devnet (fictional) | Artifact correspondence independently checked | 2026-01-03 (example) |
+
+A reader should be able to explain, for each row, exactly which claim is
+supported and which are not. If a row cannot be explained that way, treat it
+as deployment-reported only.
+
+## Evidence manifest (reproducible offline)
+
+Sources used for this guide, pinned to the public revision inspected:
+
+| Source | Public revision | SHA-256 |
+|---|---|---|
+| `docs/devnet-program-catalog.md` (upstream `main` at inspection) | `8a46e63` (merge PR #1206) | `DE7136E02AA542B8F7B26B59313B76994B920F72F2611BEEBCCB1974892F0C9B` |
+| This guide (`docs/catalog-usability.md`) | draft branch commit | see repository history |
+
+Verify offline with: `Get-FileHash <file> -Algorithm SHA256` (PowerShell) or
+`sha256sum <file>` (POSIX). Recompute after checkout; a mismatch means the
+file differs from the inspected revision.
+
+## Limitations and independent review
+
+- This guide describes documentation/navigation only. It does not verify any
+  real program, deployment, or artifact.
+- Catalog contents change as publishers update receipts; check the record
+  timestamp every time.
+- Independent review: draft checked against the source document above and
+  the issue acceptance criteria before publication; remaining risk is
+  misunderstanding of upstream terminology, flagged for maintainer review.
+- AI disclosure: drafted with AI assistance, reviewed and submitted by a
+  human account holder under DCO sign-off.
+
 ## Reporting a problem with a record
 
 Report factual errors (wrong digest, dead source link, stale status) against
